@@ -11,7 +11,14 @@
   <style>
   :root{--accent:#0E9AA7;--sand:#f7f1e6;--ink:#1f2a2e}
   *{box-sizing:border-box}
-  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--sand);color:var(--ink);line-height:1.5}
+ 
+.sprite{position:absolute;width:0;height:0}
+.ic{width:1.15em;height:1.15em;margin-right:.5em;vertical-align:-.2em;flex:none;fill:none;stroke:#0E9AA7;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.host-link{margin:0;padding:22px 0 28px}
+.host-btn{display:inline-flex;align-items:center;padding:6px 14px;border:1.5px solid #0E9AA7;border-radius:999px;color:#0B6E77;font-size:14px;font-weight:600;text-decoration:none}
+.host-btn:hover{background:#0E9AA7;color:#fff}
+.host-btn .ic{stroke:currentColor}
+ body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--sand);color:var(--ink);line-height:1.5}
   header{background:var(--accent);color:#fff;padding:18px 20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
   header strong{font-size:1.2rem}
   nav a{color:#fff;text-decoration:none;margin-left:14px;font-size:.95rem;opacity:.9}
@@ -43,6 +50,22 @@
 </style>
 </head>
 <body>
+<svg class="sprite" aria-hidden="true">
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+<symbol id="i-health" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></symbol>
+<symbol id="i-food" viewBox="0 0 24 24"><path d="M6 7h12l1 13H5z"/><path d="M9 7a3 3 0 0 1 6 0"/></symbol>
+<symbol id="i-car" viewBox="0 0 24 24"><path d="M4 15v-4l2-5h12l2 5v4z"/><path d="M4 11h16"/><circle cx="8" cy="17" r="1.6"/><circle cx="16" cy="17" r="1.6"/></symbol>
+<symbol id="i-plane" viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></symbol>
+<symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+<symbol id="i-beauty" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></symbol>
+<symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M8 7.5 20 18M8 16.5 20 6"/></symbol>
+<symbol id="i-basket" viewBox="0 0 24 24"><path d="M3 9h18l-2 11H5z"/><path d="M8 9l3-5M16 9l-3-5"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="i-bike" viewBox="0 0 24 24"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17l4-8h5l3 8M10 9H7"/></symbol>
+<symbol id="i-moto" viewBox="0 0 24 24"><circle cx="5" cy="17" r="3"/><circle cx="19" cy="17" r="3"/><path d="M5 17h5l3-7h4l2 7M13 10l-2-3H8"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V3h10v6"/><rect x="4" y="9" width="16" height="8" rx="2"/><path d="M7 14h10v7H7z"/></symbol>
+</svg>
 <header>
   <strong>Las Terrenas</strong>
   <nav><a href="index.html?lang=es">ES</a><a href="en.html">EN</a><a href="fr.html">FR</a><a href="it.html">IT</a></nav>
@@ -57,36 +80,40 @@
 <div class="grid">
 
   
-  <div class="card"><h2>Komida</h2><p>Supermarkets and restaurants delivered to your door. Also pharmacies and shops.</p><a class="btn" href="https://www.komida.app/">Website</a><div class="stores"><a href="https://play.google.com/store/apps/details?id=pro.komida">Android</a><a href="https://apps.apple.com/us/app/komida/id1356304936">iPhone</a></div></div>
+  <div class="card"><h2><svg class="ic"><use href="#i-food"/></svg>Komida</h2><p>Supermarkets and restaurants delivered to your door. Also pharmacies and shops.</p><a class="btn" href="https://www.komida.app/">Website</a><div class="stores"><a href="https://play.google.com/store/apps/details?id=pro.komida">Android</a><a href="https://apps.apple.com/us/app/komida/id1356304936">iPhone</a></div></div>
 
-  <div class="card"><h2>Covoiturage Las Terrenas</h2><p>Shared rides to and from the airports: post your trip or join someone else's.</p><a class="btn" href="https://covoiturage-lasterrenas.com/">Open Covoiturage</a></div>
+  <div class="card"><h2><svg class="ic"><use href="#i-plane"/></svg>Covoiturage Las Terrenas</h2><p>Shared rides to and from the airports: post your trip or join someone else's.</p><a class="btn" href="https://covoiturage-lasterrenas.com/">Open Covoiturage</a></div>
 
-  <div class="card"><h2>Montate</h2><p>Compare cars, SUVs, scooters, ATVs, buggies, golf carts and boats from local rental companies.</p><a class="btn" href="https://www.montate.app/">Open Montate</a></div>
+  <div class="card"><h2><svg class="ic"><use href="#i-car"/></svg>Montate</h2><p>Compare cars, SUVs, scooters, ATVs, buggies, golf carts and boats from local rental companies.</p><a class="btn" href="https://www.montate.app/">Open Montate</a></div>
 
-  <div class="card"><h2>VAMO</h2><p>What's happening in Las Terrenas: live music, nightlife, restaurants, excursions and local deals.</p><a class="btn" href="https://vamo-app.com/las-terrenas/">Website</a><div class="stores"><a href="https://play.google.com/store/apps/details?id=com.vamoapp.vamomobile">Android</a><a href="https://apps.apple.com/us/app/vamo-events-experiences/id6754926862">iPhone</a></div></div>
+  <div class="card"><h2><svg class="ic"><use href="#i-music"/></svg>VAMO</h2><p>What's happening in Las Terrenas: live music, nightlife, restaurants, excursions and local deals.</p><a class="btn" href="https://vamo-app.com/las-terrenas/">Website</a><div class="stores"><a href="https://play.google.com/store/apps/details?id=com.vamoapp.vamomobile">Android</a><a href="https://apps.apple.com/us/app/vamo-events-experiences/id6754926862">iPhone</a></div></div>
 
-  <div class="card"><h2>eldoctor.do</h2><p>Medical directory of the Dominican Republic: independent doctors and clinics with profiles and contact details.</p><a class="btn" href="https://eldoctor.do">Open eldoctor.do</a></div>
+  <div class="card"><h2><svg class="ic"><use href="#i-health"/></svg>eldoctor.do</h2><p>Medical directory of the Dominican Republic: independent doctors and clinics with profiles and contact details.</p><a class="btn" href="https://eldoctor.do">Open eldoctor.do</a></div>
 
-  <div class="card"><h2>Tiguere</h2><p>Barber booking in the Dominican Republic: find a barbershop, pick your service and time, and book in seconds. Barbershop owners manage services, hours and team.</p><a class="btn" href="https://www.aykedevsolutions.do/tiguere">Website</a><div class="stores"><a href="https://play.google.com/store/apps/details?id=com.tiguere.app">Android</a><a href="https://apps.apple.com/it/app/tiguere/id6836525780">iPhone</a></div></div>
-<div class="card"><h2>La Reina App</h2><p>The app for women in the Dominican Republic to take care of themselves and enjoy a moment of relaxation: nails, hair, massages, spa, hair removal, aesthetic treatments, facials, makeup, lashes and brows, plus yoga, pilates and dance to add some salsa to your free time. Book your appointment in one click.</p><a class="btn" href="https://www.aykedevsolutions.do/lareina">Website</a><div class="stores"><a href="https://play.google.com/store/apps/details?id=com.reina.app">Android</a><a href="https://apps.apple.com/us/app/la-reina/id6838793442">iPhone</a></div></div>
-  <div class="card"><h2>Konmigo</h2><p>Shared rides to and from the airports: pick your day and find your travel crew.</p><a class="btn" href="https://www.konmigo.com/">Open Konmigo</a></div>
+  
 
-  <div class="card"><h2>LindoMarket</h2><p>Fresh produce, groceries and drinks with home delivery in the Dominican Republic.</p><a class="btn" href="https://lindomarket.com/">Open LindoMarket</a></div>
+<div class="card"><h2><svg class="ic"><use href="#i-beauty"/></svg>La Reina App</h2><p>The app for women in the Dominican Republic to take care of themselves and enjoy a moment of relaxation: nails, hair, massages, spa, hair removal, aesthetic treatments, facials, makeup, lashes and brows, plus yoga, pilates and dance to add some salsa to your free time. Book your appointment in one click.</p><a class="btn" href="https://www.aykedevsolutions.do/lareina">Website</a><div class="stores"><a href="https://play.google.com/store/apps/details?id=com.reina.app">Android</a><a href="https://apps.apple.com/us/app/la-reina/id6838793442">iPhone</a></div></div>
 
-  <div class="card"><h2>Las Terrenas Explorer</h2><p>The digital tourist office: map, hotels, restaurants, tours, wellness and a direct helpline.</p><a class="btn" href="https://www.lasterrenasexplorer.com/">Open the guide</a></div>
+<div class="card"><h2>Tiguere</h2><p>Barber booking in <svg class="ic"><use href="#i-scissors"/></svg>the Dominican Republic: find a barbershop, pick your service and time, and book in seconds. Barbershop owners manage services, hours and team.</p><a class="btn" href="https://www.aykedevsolutions.do/tiguere">Website</a><div class="stores"><a href="https://play.google.com/store/apps/details?id=com.tiguere.app">Android</a><a href="https://apps.apple.com/it/app/tiguere/id6836525780">iPhone</a></div></div>
 
-  <div class="card"><h2>PedidosYa</h2><p>Supermarket and restaurant delivery across the Dominican Republic.</p><a class="btn" href="https://www.pedidosya.com.do/">Website</a></div>
+  <div class="card"><h2><svg class="ic"><use href="#i-plane"/></svg>Konmigo</h2><p>Shared rides to and from the airports: pick your day and find your travel crew.</p><a class="btn" href="https://www.konmigo.com/">Open Konmigo</a></div>
+
+  <div class="card"><h2><svg class="ic"><use href="#i-cart"/></svg>LindoMarket</h2><p>Fresh produce, groceries and drinks with home delivery in the Dominican Republic.</p><a class="btn" href="https://lindomarket.com/">Open LindoMarket</a></div>
+
+  <div class="card"><h2><svg class="ic"><use href="#i-map"/></svg>Las Terrenas Explorer</h2><p>The digital tourist office: map, hotels, restaurants, tours, wellness and a direct helpline.</p><a class="btn" href="https://www.lasterrenasexplorer.com/">Open the guide</a></div>
+
+  <div class="card"><h2><svg class="ic"><use href="#i-bike"/></svg>PedidosYa</h2><p>Supermarket and restaurant delivery across the Dominican Republic.</p><a class="btn" href="https://www.pedidosya.com.do/">Website</a></div>
 
 <div class="card">
-  <h2>GoConcho – Motorcycle Taxi</h2>
+  <h2><svg class="ic"><use href="#i-moto"/></svg>GoConcho – Motorcycle Taxi</h2>
   <p>Motorcycle Taxi: your fast, convenient and affordable transportation. Book your moto taxi and easily reach your destination!</p>
   <a class="btn" href="https://goconcho.com/">Discover GoConcho</a>
 </div>
 
-  <div class="card"><h2>Agua Luxor — Water Jugs</h2><p>Local purification plant with home delivery. 5-gallon returnable jugs, sealed at the plant. Multi-stage filtration and reverse osmosis.</p><a class="btn" href="tel:+18295560889">Order water: 829-556-0889</a></div>
+  <div class="card"><h2><svg class="ic"><use href="#i-drop"/></svg>Agua Luxor — Water Jugs</h2><p>Local purification plant with home delivery. 5-gallon returnable jugs, sealed at the plant. Multi-stage filtration and reverse osmosis.</p><a class="btn" href="tel:+18295560889">Order water: 829-556-0889</a></div>
 
 
-<h2 class="section-title emergency">Emergencies</h2>
+<h2 class="section-title emergency"><svg class="ic"><use href="#i-alert"/></svg>Emergencies</h2>
 <div class="grid">
   <div class="card emergency"><h2>911</h2><p>Emergencies: police, ambulance and fire service nationwide.</p><a class="btn" href="tel:911">Call 911</a></div>
   <div class="card emergency"><h2>National Police</h2><p>Las Terrenas station.</p><a class="btn" href="tel:8092406022">Call 809-240-6022</a></div>
